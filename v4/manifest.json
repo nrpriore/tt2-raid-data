@@ -2,7 +2,7 @@
   "dataVersion": "2026.12.23-01.16",
   "releaseNotes": {
     "title": "New Master Tier Season!",
-    "description": "Updated season boosts, new equipment set, clan tech tree, and much more! Read the full change log in the store or on Discord."
+    "description": "Updated season boosts, new equipment set, clan tech tree, and much more! Read the full change log on Discord."
   },
   "csvData": {
     "baseUrl": "https://nrpriore.github.io/tt2-raid-data/v4/data/",
